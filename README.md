@@ -1,26 +1,50 @@
-<p align="center"> 
-  <img src="https://komarev.com/ghpvc/?username=gus-goes&label=Profile%20views&color=0e75b6&style=flat" alt="gus-goes" /> 
-</p>
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=0EA8F7&width=435&lines=Ol%C3%A1+pessoal%2C;Me+chamo+Gustavo+Goes;Dev+Front+End." alt="Typing SVG"/></a>
-
-Sou um desenvolvedor apaixonado, com uma motivação constante para aprender, criar e inovar.
-Aqui você encontrará uma coleção dos meus projetos, experimentos e contribuições open-source.
-
-Atualmente, foco no desenvolvimento de aplicações web modernas, design de interfaces (UI/UX) e soluções digitais que geram impacto.
-
-## 🚀 Linguagens de Programação e Ferramentas
-
+<h1 align="center">Gustavo Goes</h1>
+<p align="center"><strong>Desenvolvedor de software · Fundador da FLUXER</strong></p>
+<p align="center">Interfaces bem construídas, tecnologia com propósito e sistemas que simplificam a rotina dos negócios.</p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,react,vue,tailwind,bootstrap,aws,git,figma,ps,pr" />
+  <a href="https://fluxersistemas.tech/">FLUXER</a> ·
+  <a href="https://www.linkedin.com/in/gus-goes/">LinkedIn</a> ·
+  <a href="https://github.com/gus-goes?tab=repositories">Projetos no GitHub</a>
 </p>
 
-## 📊 GitHub Stats
+---
 
-<p align="center">
-  <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=gus-goes&theme=tokyo-night" alt="Gustavo's github activity graph"/>
-  </a>
-  <br><br>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gus-goes&layout=compact&langs_count=7&theme=tokyonight"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=gus-goes&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-</p>
+## Sobre mim
+
+Sou desenvolvedor com foco em aplicações web, experiência do usuário e desenvolvimento de interfaces. Na FLUXER, trabalho na criação de sites profissionais e sistemas sob medida, unindo design, desenvolvimento e atenção à segurança e à usabilidade.
+
+Também mantenho projetos de estudo e experimentação neste perfil, como parte da minha evolução técnica.
+
+## O que estou construindo
+
+### [FLUXER](https://fluxersistemas.tech/)
+
+Desenvolvimento de soluções digitais para negócios, com uma identidade visual própria e foco em experiências responsivas.
+
+- Sites profissionais e sistemas personalizados.
+- Site institucional e painel de operação comercial.
+- FLUXER Barber, um produto separado em desenvolvimento.
+
+## Tecnologias e ferramentas
+
+| Área | Ferramentas |
+| :--- | :--- |
+| **Front-end** | React · Vue.js · JavaScript · TypeScript · HTML · CSS |
+| **Interface** | Tailwind CSS · Bootstrap · Figma |
+| **Dados e aplicações** | Supabase · Python |
+| **Desenvolvimento** | Git · GitHub · AWS |
+
+## Projetos em destaque
+
+| Projeto | Descrição |
+| :--- | :--- |
+| [Cookin' Up](https://github.com/gus-goes/cookin-up) | Aplicação em Vue.js que sugere receitas com base nos ingredientes selecionados. |
+| [Clone TabNews](https://github.com/gus-goes/clone-tabnews) | Projeto de estudo inspirado no TabNews, desenvolvido no contexto do Curso.dev. |
+| [Social Links Profile](https://github.com/gus-goes/FrontendMento-SocialLinkProfile) | Desafio do Frontend Mentor com foco na construção de interface. |
+| [Análise de vendas mensais](https://github.com/gus-goes/An-lise-Completa-de-Vendas-Mensais) | Estudo de dados de vendas com Python, Pandas, NumPy e Matplotlib. |
+
+<p align="center"><a href="https://github.com/gus-goes?tab=repositories">Ver todos os repositórios →</a></p>
+
+---
+
+<p align="center"><strong>FLUXER</strong> · Tecnologia que simplifica negócios.<br/> <a href="https://fluxersistemas.tech/">Conheça a FLUXER</a></p>
