@@ -1,10 +1,10 @@
 <h1 align="center">Gustavo Goes</h1>
-<p align="center"><strong>Desenvolvedor de software · Fundador da FLUXER</strong></p>
+<p align="center"><strong>Desenvolvedor na FLUXER</strong></p>
 <p align="center">Interfaces bem construídas, tecnologia com propósito e sistemas que simplificam a rotina dos negócios.</p>
 <p align="center">
   <a href="https://fluxersistemas.tech/">FLUXER</a> ·
   <a href="https://www.linkedin.com/in/gus-goes/">LinkedIn</a> ·
-  <a href="https://github.com/gus-goes?tab=repositories">Projetos no GitHub</a>
+  <a href="https://github.com/gus-goes?tab=repositories">GitHub</a>
 </p>
 
 ---
@@ -13,17 +13,29 @@
 
 Sou desenvolvedor com foco em aplicações web, experiência do usuário e desenvolvimento de interfaces. Na FLUXER, trabalho na criação de sites profissionais e sistemas sob medida, unindo design, desenvolvimento e atenção à segurança e à usabilidade.
 
-Também mantenho projetos de estudo e experimentação neste perfil, como parte da minha evolução técnica.
+## Projetos selecionados
 
-## O que estou construindo
+### Plataformas e sistemas
 
-### [FLUXER](https://fluxersistemas.tech/)
+**Cysten Night** · Plataforma de filmes<br />
+Site voltado à experiência de navegação e visualização de filmes online.
 
-Desenvolvimento de soluções digitais para negócios, com uma identidade visual própria e foco em experiências responsivas.
+**MRC Kiada** · Sistema de triagem<br />
+Sistema desenvolvido para o contexto de um Trabalho de Conclusão de Curso (TCC).
 
-- Sites profissionais e sistemas personalizados.
-- Site institucional e painel de operação comercial.
-- FLUXER Barber, um produto separado em desenvolvimento.
+**Arena Mister** · Painel administrativo<br />
+Painel de gestão para o projeto Arena Mister. Desenvolvimento em repositório privado.
+
+### Sites e presença digital
+
+**[Portfólio pessoal](https://github.com/gus-goes/portfolio)** · Site profissional<br />
+Apresentação dos meus projetos e trajetória no desenvolvimento de software.
+
+**[Mister Torcidas](https://github.com/gus-goes/MisterTorcida-Site)** · Site público<br />
+Desenvolvimento do site do projeto Mister Torcidas.
+
+**FEPESBA** · Site institucional<br />
+Projeto de desenvolvimento web para a FEPESBA.
 
 ## Tecnologias e ferramentas
 
@@ -33,17 +45,6 @@ Desenvolvimento de soluções digitais para negócios, com uma identidade visual
 | **Interface** | Tailwind CSS · Bootstrap · Figma |
 | **Dados e aplicações** | Supabase · Python |
 | **Desenvolvimento** | Git · GitHub · AWS |
-
-## Projetos em destaque
-
-| Projeto | Descrição |
-| :--- | :--- |
-| [Cookin' Up](https://github.com/gus-goes/cookin-up) | Aplicação em Vue.js que sugere receitas com base nos ingredientes selecionados. |
-| [Clone TabNews](https://github.com/gus-goes/clone-tabnews) | Projeto de estudo inspirado no TabNews, desenvolvido no contexto do Curso.dev. |
-| [Social Links Profile](https://github.com/gus-goes/FrontendMento-SocialLinkProfile) | Desafio do Frontend Mentor com foco na construção de interface. |
-| [Análise de vendas mensais](https://github.com/gus-goes/An-lise-Completa-de-Vendas-Mensais) | Estudo de dados de vendas com Python, Pandas, NumPy e Matplotlib. |
-
-<p align="center"><a href="https://github.com/gus-goes?tab=repositories">Ver todos os repositórios →</a></p>
 
 ---
 
